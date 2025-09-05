@@ -1,0 +1,204 @@
+*{               /*Se aplicar em todos os elementos com **/
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  padding: 15px 0;     /* tamanho  do negocio cinza do menu*/
+  position: sticky;
+  top: 0;
+  z-index: 10; /*mantém fixo o menu*/
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;                      /*alinha os itens */ 
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 40px;                               /*Logo senai*/
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;                  
+  font-weight: bold;                     
+}
+
+.btn-cadastro {
+  background-color: red;
+  padding: 10px 15px;
+  border-radius: 15px;                                   /*Botão de cima de cadastre-se*/
+  color: white;
+}
+
+/* Banner */
+.banner {
+  background-image: url('img/destaque.jpg');               /*Imagem de fundo de escritorio*/
+  background-size: cover;                                /*Cobrir todo o fundo*/
+  background-position: center;                /*Centro*/
+  height: 450px;
+  display: flex;
+  align-items: center;            
+  justify-content: center;
+  text-align: left;
+  position: relative;
+
+}
+
+.banner-content {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 30px;                                       /*Botão de aprendizagem online*/
+  border-radius: 10px;
+  margin-left: -600px;
+}
+
+.banner h1 {
+  font-size: 35px;                            /*letra e cor do texto */
+  color: #333;
+}
+
+.banner span {
+  color: red;                             /*a mudança de cor de texto*/
+}
+
+.banner button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  font-size: 20px;
+  background-color: red;
+  border: none;                            /*não ter borda*/
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Conteúdo */
+.conteudo {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.conteudo h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.conteudo p {
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: #444;
+  text-align: left;
+}
+
+.conteudo img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px black ;
+   width: 400px;
+   height: 200px;
+
+
+}
+
+/* Rodapé */
+footer {
+  background-color: #5f5e5e;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-around;
+}
+
+footer p{
+    text-align: right;
+}
+
+.paragrafo{
+    text-align: justify;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+
+footer img {
+  height: 30px;
+  margin-bottom: 10px;
+  justify-content: left;
+  
+  
+}
+
+/* WhatsApp flutuante */
+.whatsapp {
+  position: fixed;     /*Fixar o zap zap */
+  bottom: 20px;   /*Onde ele vai ficar*/
+  right: 20px;    /*E para ele ser a direita*/
+}
+
+.whatsapp img {
+  width: 50px;     /*Tamanho da borda*/
+  background-color: rgba(133, 255, 133, 0.5);
+  border-radius: 100px;       /*Deixa a borda redondo do zap zap*/
+  padding: 5%;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+    flex-direction: column;  /*Deixa em coluna*/
+    align-items: flex-start;
+  }
+    nav {
+    margin-top: 10px; /*A parte de cima do menu*/
+  }
+  .banner {
+    height: 400px; /*a imagem aumenta e diminui*/
+  }
+  .banner-content {
+    padding: 20px; /*Aumenta a borda transparente do botão*/
+  }
+  .banner-content{
+    display: flex;   /*Movimenta onde você quiser*/
+   justify-content: center; /*Alinha no centro */
+   margin: auto;  /*leva a borda e o butão para onde o justify-content mandar*/
+  }
+  .banner button {
+    font-size: 15px; /*Tamanho do botão de acessar*/
+    border-radius: 15px;
+  }
+  .banner h1 {
+    font-size: 25px;  /*Tamanho do h1 do botão*/
+  }
+  .conteudo h2 {
+    font-size: 20px; /*Tamanho do paragrafos*/
+  }
+  nav a {
+    display: block; 
+    margin: 10px 0; /*Tamanho do troço transparente do menu*/
+  }
+  .container {
+    align-items: center;  /*Alinha no centro */
+  }
+}
