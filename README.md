@@ -1,6 +1,7 @@
 Portal SENAI
 -
 *Descrição*
+
 -Este projeto é uma landing page estática para um portal do SENAI-SP, criada com HTML e CSS. A página tem como objetivo principal apresentar informações sobre os cursos de forma direta e atrativa para os visitantes, com foco em "Aprendizagem Online". A estrutura é simples, com seções de cabeçalho, banner, conteúdo e rodapé.
 
 -Observação: Este projeto foi desenvolvido com foco em demonstrar as técnicas de design responsivo usando apenas HTML e CSS. As funcionalidades como links, botões e formulário são apenas para fins de representação e não estão ativas.
